@@ -2,49 +2,45 @@
 
 # Hi, I'm Gio 👋
 
-**Embedded Software Engineer**
+**Junior Embedded Software Engineer** · Bare-metal and RTOS firmware for 8, 16 and 32 bit microcontrollers
 
-</div>
-
----
-
-### ⚡ Embedded toolkit
-
-- **Languages:** ASM · C · C++
-- **Communication Protocols:** UART · SPI · I²C · RS-232 · RS-485 · Modbus · CAN · LoRaWAN
-- **Peripheral Drivers:** GPIO · ADC · DAC · PWM · Timers · Interrupts · DMA
-- **Firmware:** Device drivers · Register-level programming · State machines · ThreadX
-- **Devices:** WNK125P & WNK80MA Pressure Sensor · NTC temperature sensor · ISM330DHCX Accelormeter & Gyroscope · SPI Flash · LSD · Switches
-- **Debugging:** JTAG / SWD · Serial debugging · Oscilloscopes · Logic analyzers
-- **Hardware:** Datasheets · Schematics
-
-### 🛠️ My workbench
-
-**MCUs I've worked with**
-
-AVR · ESP32 · STM32 · PIC32
-
-**Tools I use**
-
-- IAR Embedded Workbench
-- MPLAB IDE & IPE
-- Arduino IDE
-- STM32CubeIDE
-- STM32CubeProgrammer
-- Platform IO
----
-
-<div align="center">
-
-![AVR](https://img.shields.io/badge/AVR-CC0000?style=for-the-badge)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge)
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
 ![PIC32](https://img.shields.io/badge/PIC32-CC0000?style=for-the-badge)
-
-![IAR Embedded Workbench](https://img.shields.io/badge/IAR_Embedded_Workbench-24292F?style=flat-square)
-![MPLAB](https://img.shields.io/badge/MPLAB-CC0000?style=flat-square)
-![Arduino IDE](https://img.shields.io/badge/Arduino_IDE-00878F?style=flat-square&logo=arduino&logoColor=white)
-![STM32CubeIDE](https://img.shields.io/badge/STM32CubeIDE-03234B?style=flat-square)
-![STM32CubeProgrammer](https://img.shields.io/badge/STM32CubeProgrammer-03234B?style=flat-square)
+![PIC24F](https://img.shields.io/badge/PIC24F-CC0000?style=for-the-badge)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![AVR](https://img.shields.io/badge/AVR-CC0000?style=for-the-badge)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 
 </div>
+
+I write firmware for STM32 and PIC32. I use ESP32, AVR and Raspberry Pi for research and side projects.
+
+---
+
+## Toolkit
+
+| Area | Experience |
+| :--- | :--- |
+| **Firmware** | Bare-metal, register-level programming · Device drivers · Interrupt handling · State machines |
+| **RTOS** | ThreadX · FreeRTOS |
+| **Peripherals** | GPIO · ADC · DAC · PWM · Timers · OC · IC · DMA |
+| **Wired comms** | UART · SPI · I²C · CAN · RS-232 · RS-485 · Modbus |
+| **Wireless** | LoRaWAN · Wi-Fi |
+| **Debug** | JTAG / SWD · Serial logging · Oscilloscope · Saleae Logic analyzer |
+| **Hardware** | Datasheets · Reference manuals · Schematics |
+| **IDEs & tools** | IAR Embedded Workbench · MPLAB X · STM32CubeIDE · STM32CubeProgrammer · Arduino IDE · PlatformIO |
+
+## Drivers
+
+I write the drivers for the hardware below and integrate them into the application firmware.
+
+| Category | Devices |
+| :--- | :--- |
+| **Sensors** | ISM330DHCX 6-axis IMU · WNK125P and WNK80MA pressure sensors · NTC thermistor · Pulse output flowmeter · Single channel encoder |
+| **Motors** | Stepper motor · Auger drive motor · Gear motor |
+| **Valves** | On/off valves · Pulsed metering valves |
+| **I/O** | GPIO · MCP23S08 SPI I/O expander · Low-side drivers · Switches · DIAG LEDs |
+| **Storage** | SPI flash |
